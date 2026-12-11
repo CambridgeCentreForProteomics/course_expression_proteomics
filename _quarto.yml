@@ -12,6 +12,7 @@ project:
     - materials.Rmd
     - materials/**
     - "!materials/*/no_render"
+    - "!rv/"
 
 format: crit-format-html
 
