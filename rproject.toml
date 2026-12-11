@@ -33,6 +33,7 @@ dependencies = [
     { name = "enrichplot", bioconductor = true },
     { name = "GOSemSim", bioconductor = true },
     { name = "limma", bioconductor = true },
+    { name = "limpa", bioconductor = true },
     { name = "MsCoreUtils", bioconductor = true },
     { name = "NormalyzerDE", bioconductor = true },
     { name = "org.Hs.eg.db", bioconductor = true },
