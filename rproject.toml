@@ -1,0 +1,44 @@
+
+[project]
+name = "expression-proteomics"
+r_version = "4.6"
+
+repositories = [
+    { alias = "P3M", url = "https://packagemanager.posit.co/cran/latest" },
+    { alias = "CRAN", url = "https://cloud.r-project.org/", force_source = true },
+    { bioconductor = "3.23", force_source = true },
+]
+
+dependencies = [
+
+    # compilation dependencies
+    { name = "Rcpp", repository = "CRAN" },
+    { name = "BiocManager", repository = "CRAN" },
+    { name = "factoextra", repository = "CRAN" },
+    { name = "ggbeeswarm", repository = "CRAN" },
+    { name = "ggrepel", repository = "CRAN" },
+    { name = "ggupset", repository = "CRAN" },
+    { name = "matrixStats", repository = "CRAN" },
+    { name = "naniar", repository = "CRAN" },
+    { name = "patchwork", repository = "CRAN" },
+    { name = "pheatmap", repository = "CRAN" },
+    { name = "RColorBrewer", repository = "CRAN" },
+    { name = "readxl", repository = "CRAN" },
+    { name = "tidyverse", repository = "CRAN" },
+    { name = "here", repository = "CRAN" },
+
+    # Bioconductor
+    { name = "AnnotationDbi", bioconductor = true },
+    { name = "clusterProfiler", bioconductor = true },
+    { name = "enrichplot", bioconductor = true },
+    { name = "GOSemSim", bioconductor = true },
+    { name = "limma", bioconductor = true },
+    { name = "MsCoreUtils", bioconductor = true },
+    { name = "NormalyzerDE", bioconductor = true },
+    { name = "org.Hs.eg.db", bioconductor = true },
+    { name = "QFeatures", bioconductor = true },
+    "arrow",
+]
+
+[project.packages_env_vars."arrow"]
+ARROW_WITH_ZSTD = "ON"
