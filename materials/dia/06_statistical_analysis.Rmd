@@ -132,9 +132,7 @@ group_sizes <- table(se$group)
 
 CRP is quantified in `r n_quantified["CRP", "control"]` of `r group_sizes[["control"]]` controls, `r n_quantified["CRP", "Covid19"]` of `r group_sizes[["Covid19"]]` COVID-19 samples and `r n_quantified["CRP", "MPXV"]` of `r group_sizes[["MPXV"]]` MPXV samples.
 CRP rises sharply in plasma during inflammation, so the most likely explanation is that it is below the detection limit in most controls.
-Here the missing values carry the signal, but `limma` only sees the control values that were detected, and these are the highest ones.
-Any fold change estimated from them would be too small, so the filter is right to exclude CRP from testing.
-We can still report the detection counts.
+Here the missing values carry the signal, but `limma` only sees the control values that were detected, and these are the highest ones. Hence, any fold change estimated from them would be an underestimate. Although we are not testing CRP here, it is a good example of how missing values can carry information about the biology of a protein and we can still report the detection counts where useful. 
 For a quantitative test, these proteins need a method that uses the missing values as information, such as `limpa`, introduced in the data processing lesson.
 
 These are only the proteins that passed the precursor filter in the data processing lesson.
