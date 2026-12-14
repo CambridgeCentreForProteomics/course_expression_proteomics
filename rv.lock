@@ -5,8 +5,8 @@ r_version = "4.6"
 
 [[packages]]
 name = "AnnotationDbi"
-version = "1.74.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.76.1"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "BiocGenerics", requirement = "(>= 0.29.2)" },
@@ -15,13 +15,14 @@ dependencies = [
     "DBI",
     "RSQLite",
     { name = "S4Vectors", requirement = "(>= 0.9.25)" },
-    "KEGGREST",
+    { name = "KEGGREST", requirement = "(>= 1.53.1)" },
+    "BiocBaseUtils",
 ]
 
 [[packages]]
 name = "AnnotationFilter"
-version = "1.36.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.38.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "GenomicRanges",
@@ -30,8 +31,8 @@ dependencies = [
 
 [[packages]]
 name = "Biobase"
-version = "2.72.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "2.74.1"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "BiocGenerics", requirement = "(>= 0.27.1)" },
@@ -39,15 +40,15 @@ dependencies = [
 
 [[packages]]
 name = "BiocBaseUtils"
-version = "1.14.2"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.16.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = []
 
 [[packages]]
 name = "BiocGenerics"
-version = "0.58.1"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "0.60.1"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "generics",
@@ -62,13 +63,13 @@ dependencies = []
 
 [[packages]]
 name = "Biostrings"
-version = "2.80.2"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "2.82.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "BiocGenerics", requirement = "(>= 0.37.0)" },
     { name = "S4Vectors", requirement = "(>= 0.27.12)" },
-    { name = "IRanges", requirement = "(>= 2.31.2)" },
+    { name = "IRanges", requirement = "(>= 2.47.5)" },
     { name = "XVector", requirement = "(>= 0.37.1)" },
     "Seqinfo",
     "crayon",
@@ -83,14 +84,16 @@ dependencies = []
 
 [[packages]]
 name = "DOSE"
-version = "4.6.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "4.8.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "AnnotationDbi",
-    { name = "enrichit", requirement = "(>= 0.0.4)" },
+    { name = "enrichit", requirement = "(>= 0.2.2)" },
     "ggplot2",
-    { name = "GOSemSim", requirement = "(>= 2.37.1)" },
+    { name = "GOSemSim", requirement = "(>= 2.39.2)" },
+    { name = "gson", requirement = "(>= 0.0.5)" },
+    "memoise",
     "reshape2",
     { name = "yulab.utils", requirement = "(> 0.2.2)" },
 ]
@@ -112,16 +115,16 @@ dependencies = [
 
 [[packages]]
 name = "DelayedArray"
-version = "0.38.2"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "0.40.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "Matrix",
-    { name = "BiocGenerics", requirement = "(>= 0.53.3)" },
+    { name = "BiocGenerics", requirement = "(>= 0.59.12)" },
     { name = "MatrixGenerics", requirement = "(>= 1.1.3)" },
-    { name = "S4Vectors", requirement = "(>= 0.47.6)" },
-    { name = "IRanges", requirement = "(>= 2.17.3)" },
-    { name = "S4Arrays", requirement = "(>= 1.9.3)" },
+    { name = "S4Vectors", requirement = "(>= 0.51.2)" },
+    { name = "IRanges", requirement = "(>= 2.47.1)" },
+    { name = "S4Arrays", requirement = "(>= 1.13.2)" },
     { name = "SparseArray", requirement = "(>= 1.7.5)" },
 ]
 
@@ -168,54 +171,54 @@ dependencies = []
 
 [[packages]]
 name = "GO.db"
-version = "3.23.1"
-source = { repository = "https://bioconductor.org/packages/3.23/data/annotation" }
+version = "3.24.0"
+source = { repository = "https://bioconductor.org/packages/3.24/data/annotation" }
 force_source = true
 dependencies = [
-    { name = "AnnotationDbi", requirement = "(>= 1.73.0)" },
+    { name = "AnnotationDbi", requirement = "(>= 1.75.2)" },
 ]
 
 [[packages]]
 name = "GOSemSim"
-version = "2.38.3"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "2.40.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "AnnotationDbi",
     "DBI",
     "digest",
     "GO.db",
+    "Rcpp",
     "rlang",
     { name = "yulab.utils", requirement = "(>= 0.2.3)" },
-    "Rcpp",
 ]
 
 [[packages]]
 name = "GenomicRanges"
-version = "1.64.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.66.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "BiocGenerics", requirement = "(>= 0.53.2)" },
-    { name = "S4Vectors", requirement = "(>= 0.45.2)" },
-    { name = "IRanges", requirement = "(>= 2.43.6)" },
+    { name = "S4Vectors", requirement = "(>= 0.51.9)" },
+    { name = "IRanges", requirement = "(>= 2.47.3)" },
     { name = "Seqinfo", requirement = "(>= 0.99.3)" },
 ]
 
 [[packages]]
 name = "IRanges"
-version = "2.46.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "2.48.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
-    { name = "BiocGenerics", requirement = "(>= 0.53.2)" },
-    { name = "S4Vectors", requirement = "(>= 0.47.6)" },
+    { name = "BiocGenerics", requirement = "(>= 0.59.5)" },
+    { name = "S4Vectors", requirement = "(>= 0.51.8)" },
 ]
 
 [[packages]]
 name = "KEGGREST"
-version = "1.52.2"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.54.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "httr",
@@ -241,8 +244,8 @@ dependencies = [
 
 [[packages]]
 name = "MatrixGenerics"
-version = "1.24.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.26.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "matrixStats", requirement = "(>= 1.4.1)" },
@@ -260,8 +263,8 @@ dependencies = [
 
 [[packages]]
 name = "MsCoreUtils"
-version = "1.24.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.26.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "S4Vectors",
@@ -272,8 +275,8 @@ dependencies = [
 
 [[packages]]
 name = "MultiAssayExperiment"
-version = "1.38.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.40.1"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "SummarizedExperiment",
@@ -290,8 +293,8 @@ dependencies = [
 
 [[packages]]
 name = "NormalyzerDE"
-version = "1.30.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.32.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "vsn",
@@ -308,15 +311,15 @@ dependencies = [
 
 [[packages]]
 name = "ProtGenerics"
-version = "1.44.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.46.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = []
 
 [[packages]]
 name = "QFeatures"
-version = "1.22.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.24.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "MultiAssayExperiment", requirement = "(>= 1.33.6)" },
@@ -328,10 +331,11 @@ dependencies = [
     "AnnotationFilter",
     "lazyeval",
     "Biobase",
-    { name = "MsCoreUtils", requirement = "(>= 1.7.2)" },
+    { name = "MsCoreUtils", requirement = "(>= 1.25.3)" },
     "igraph",
     "plotly",
     "tidyr",
+    "dplyr",
     "tidyselect",
     "reshape2",
 ]
@@ -400,8 +404,8 @@ dependencies = [
 
 [[packages]]
 name = "S4Arrays"
-version = "1.12.1"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.14.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "Matrix",
@@ -413,11 +417,11 @@ dependencies = [
 
 [[packages]]
 name = "S4Vectors"
-version = "0.50.3"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "0.52.1"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
-    { name = "BiocGenerics", requirement = "(>= 0.53.2)" },
+    { name = "BiocGenerics", requirement = "(>= 0.59.5)" },
 ]
 
 [[packages]]
@@ -429,26 +433,26 @@ dependencies = []
 
 [[packages]]
 name = "Seqinfo"
-version = "1.2.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.4.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "BiocGenerics",
-    { name = "S4Vectors", requirement = "(>= 0.47.6)" },
-    "IRanges",
+    { name = "S4Vectors", requirement = "(>= 0.51.8)" },
+    { name = "IRanges", requirement = "(>= 2.47.3)" },
 ]
 
 [[packages]]
 name = "SparseArray"
-version = "1.12.3"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.14.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "Matrix",
     { name = "BiocGenerics", requirement = "(>= 0.43.1)" },
     { name = "MatrixGenerics", requirement = "(>= 1.11.1)" },
     { name = "S4Vectors", requirement = "(>= 0.43.2)" },
-    { name = "S4Arrays", requirement = "(>= 1.12.1)" },
+    { name = "S4Arrays", requirement = "(>= 1.13.2)" },
     "matrixStats",
     "IRanges",
     "XVector",
@@ -463,8 +467,8 @@ dependencies = []
 
 [[packages]]
 name = "SummarizedExperiment"
-version = "1.42.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.44.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "MatrixGenerics", requirement = "(>= 1.1.3)" },
@@ -493,8 +497,8 @@ dependencies = [
 
 [[packages]]
 name = "XVector"
-version = "0.52.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "0.54.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "BiocGenerics", requirement = "(>= 0.37.0)" },
@@ -514,8 +518,8 @@ dependencies = []
 
 [[packages]]
 name = "affy"
-version = "1.90.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.92.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "BiocGenerics", requirement = "(>= 0.1.12)" },
@@ -527,8 +531,8 @@ dependencies = [
 
 [[packages]]
 name = "affyio"
-version = "1.82.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.84.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = []
 
@@ -582,8 +586,8 @@ dependencies = [
 [[packages]]
 name = "arrow"
 version = "26.0.1.1"
-source = { repository = "https://packagemanager.posit.co/cran/latest" }
-force_source = false
+source = { repository = "https://cloud.r-project.org/" }
+force_source = true
 dependencies = [
     "assertthat",
     { name = "bit64", requirement = "(>= 0.9-7)" },
@@ -793,14 +797,14 @@ dependencies = []
 
 [[packages]]
 name = "clusterProfiler"
-version = "4.20.3"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "4.22.1"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "aisdk",
     "AnnotationDbi",
     "dplyr",
-    { name = "enrichit", requirement = "(>= 0.1.1)" },
+    { name = "enrichit", requirement = "(>= 0.1.6)" },
     { name = "enrichplot", requirement = "(>= 1.9.3)" },
     "ggplot2",
     "GO.db",
@@ -1030,14 +1034,14 @@ dependencies = [
 
 [[packages]]
 name = "enrichplot"
-version = "1.32.1"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "2.0.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     { name = "aplot", requirement = "(>= 0.2.1)" },
     "DOSE",
     "dplyr",
-    "enrichit",
+    { name = "enrichit", requirement = "(>= 0.1.6)" },
     { name = "ggfun", requirement = "(>= 0.1.7)" },
     "ggnewscale",
     { name = "ggplot2", requirement = "(>= 3.5.0)" },
@@ -1407,15 +1411,15 @@ dependencies = [
 
 [[packages]]
 name = "ggtree"
-version = "4.2.1"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "4.4.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "ape",
     "aplot",
     "cli",
     "dplyr",
-    { name = "ggfun", requirement = "(>= 0.1.7)" },
+    { name = "ggfun", requirement = "(>= 0.1.8)" },
     { name = "ggiraph", requirement = "(>= 0.9.1)" },
     { name = "ggplot2", requirement = "(>= 4.0.0)" },
     "magrittr",
@@ -1424,6 +1428,7 @@ dependencies = [
     "scales",
     "tidyr",
     { name = "tidytree", requirement = "(>= 0.4.5)" },
+    "treelayout",
     { name = "treeio", requirement = "(>= 1.8.0)" },
     { name = "yulab.utils", requirement = "(>= 0.2.3)" },
 ]
@@ -1769,10 +1774,21 @@ dependencies = [
 
 [[packages]]
 name = "limma"
-version = "3.68.5"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "4.0.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
+    "statmod",
+]
+
+[[packages]]
+name = "limpa"
+version = "1.6.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
+force_source = true
+dependencies = [
+    "limma",
+    "data.table",
     "statmod",
 ]
 
@@ -1985,11 +2001,11 @@ dependencies = [
 
 [[packages]]
 name = "org.Hs.eg.db"
-version = "3.23.1"
-source = { repository = "https://bioconductor.org/packages/3.23/data/annotation" }
+version = "3.24.6"
+source = { repository = "https://bioconductor.org/packages/3.24/data/annotation" }
 force_source = true
 dependencies = [
-    { name = "AnnotationDbi", requirement = "(>= 1.73.0)" },
+    { name = "AnnotationDbi", requirement = "(>= 1.75.2)" },
 ]
 
 [[packages]]
@@ -2119,8 +2135,8 @@ dependencies = []
 
 [[packages]]
 name = "preprocessCore"
-version = "1.74.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.76.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = []
 
@@ -2203,8 +2219,8 @@ dependencies = [
 
 [[packages]]
 name = "qvalue"
-version = "2.44.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "2.46.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "ggplot2",
@@ -2700,8 +2716,8 @@ dependencies = [
 
 [[packages]]
 name = "treeio"
-version = "1.36.1"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "1.38.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "ape",
@@ -2712,6 +2728,20 @@ dependencies = [
     "tibble",
     { name = "tidytree", requirement = "(>= 0.4.5)" },
     { name = "yulab.utils", requirement = "(>= 0.1.6)" },
+]
+
+[[packages]]
+name = "treelayout"
+version = "0.1.2"
+source = { repository = "https://packagemanager.posit.co/cran/latest" }
+force_source = false
+dependencies = [
+    "ape",
+    "Rcpp",
+    "dplyr",
+    "rlang",
+    "tibble",
+    { name = "tidytree", requirement = "(>= 0.4.5)" },
 ]
 
 [[packages]]
@@ -2839,8 +2869,8 @@ dependencies = [
 
 [[packages]]
 name = "vsn"
-version = "3.80.0"
-source = { repository = "https://bioconductor.org/packages/3.23/bioc" }
+version = "3.82.0"
+source = { repository = "https://bioconductor.org/packages/3.24/bioc" }
 force_source = true
 dependencies = [
     "Biobase",

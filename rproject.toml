@@ -6,7 +6,7 @@ r_version = "4.6"
 repositories = [
     { alias = "P3M", url = "https://packagemanager.posit.co/cran/latest" },
     { alias = "CRAN", url = "https://cloud.r-project.org/", force_source = true },
-    { bioconductor = "3.23", force_source = true },
+    { bioconductor = "3.24", force_source = true },
 ]
 
 dependencies = [
@@ -26,6 +26,7 @@ dependencies = [
     { name = "readxl", repository = "CRAN" },
     { name = "tidyverse", repository = "CRAN" },
     { name = "here", repository = "CRAN" },
+    { name = "arrow", repository = "CRAN", force_source = true },
 
     # Bioconductor
     { name = "AnnotationDbi", bioconductor = true },
@@ -33,11 +34,11 @@ dependencies = [
     { name = "enrichplot", bioconductor = true },
     { name = "GOSemSim", bioconductor = true },
     { name = "limma", bioconductor = true },
+    { name = "limpa", bioconductor = true },
     { name = "MsCoreUtils", bioconductor = true },
     { name = "NormalyzerDE", bioconductor = true },
     { name = "org.Hs.eg.db", bioconductor = true },
     { name = "QFeatures", bioconductor = true },
-    "arrow",
 ]
 
 [project.packages_env_vars."arrow"]
