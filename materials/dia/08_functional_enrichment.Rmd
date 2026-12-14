@@ -272,7 +272,7 @@ dotplot(
   go_down,
   x = "Count",
   font.size = 10,
-  showCategory = Inf,
+  showCategory = nrow(as.data.frame(go_down)),
   label_format = 100,
   color = "p.adjust"
 )
@@ -307,7 +307,7 @@ dotplot(
   go_down_simplified,
   x = "Count",
   font.size = 10,
-  showCategory = Inf,
+  showCategory = nrow(as.data.frame(go_down_simplified)),
   label_format = 100,
   color = "p.adjust"
 )
@@ -328,7 +328,7 @@ The `treeplot` function from `enrichplot` hierarchically clusters the significan
 
 treeplot(
   go_down_similarity,
-  showCategory = Inf,
+  showCategory = nrow(as.data.frame(go_down_similarity)),
   nCluster = 3,
   fontsize_tiplab = 2,
   fontsize_cladelab = 3,
